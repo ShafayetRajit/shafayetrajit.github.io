@@ -6,9 +6,9 @@ profile:
   image: profile.png
 published: true
 ---
-<a href="mailto:shafayet.rajit.101@gmail.com" class="link-plain">Email</a> / <a href="http://scholar.google.com/citations?user=QYcjz7YAAAAJ" class="link-plain">Scholar</a> / <a href="http://github.com/ShafayetRajit" class="link-plain">Github</a> / <a href="http://linkedin.com/in/shafayetrajit" class="link-plain">Linkedin</a> 
+<a href="mailto:shafayet.rajit@ucdconnect.ie" class="link-plain">Email</a> / <a href="http://scholar.google.com/citations?user=QYcjz7YAAAAJ" class="link-plain">Scholar</a> / <a href="http://github.com/ShafayetRajit" class="link-plain">Github</a> / <a href="http://linkedin.com/in/shafayetrajit" class="link-plain">Linkedin</a> 
 
-I am pursuing a PhD in Veterinary Medicine under the supervision of [Dr Heather Grieve](https://people.ucd.ie/heather.grieve) and [Dr Rob Brennan](https://people.ucd.ie/rob.brennan) at University College Dublin, Ireland. Here, the goal is to use deep learning techniques on routinely collected veterinary data for population-level animal health surveillance. At the same time, the framework focuses on strong data governance practices to protect patient and owner privacy. 
+I am pursuing a PhD in Veterinary Medicine under the supervision of [Dr Heather Grieve](https://people.ucd.ie/heather.grieve) and [Dr Rob Brennan](https://people.ucd.ie/rob.brennan) at University College Dublin, Ireland. Here, the goal is to use deep learning techniques on routinely collected veterinary data for population-level animal health surveillance. At the same time, the framework focuses on strong data governance practices to protect patient and owner privacy. For a more detailed breakdown of the project and related previous work, please refer to this [presentation](https://ema-vod.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ffc6ff53-0f21-4986-818f-b50f010536ea&start=11740.495952) by Dr. Grieve. 
 
 <hr>
 
